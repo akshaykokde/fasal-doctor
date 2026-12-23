@@ -1,0 +1,6 @@
+{
+  "name": "Fasal Doctor",
+  "description": "Offline crop disease diagnosis assistant for farmers using CameraX, TensorFlow Lite, and voice in English and Hindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
